@@ -1,6 +1,6 @@
 # LineBytes
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 **Update** I have no idea how to implement this as an iterator, so this project is on pause until then.
 
